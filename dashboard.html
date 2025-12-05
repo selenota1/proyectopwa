@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis Tareas</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+    <nav class="navbar">
+        <span>Hola, <b id="userDisplay">Usuario</b></span>
+        <button id="logoutBtn" class="btn-small">Salir</button>
+    </nav>
+
+    <div class="container">
+        <h2>Mis Tareas</h2>
+        <div class="input-group">
+            <input type="text" id="taskInput" placeholder="Nueva tarea...">
+            <button id="addTaskBtn" class="btn-primary">+</button>
+        </div>
+
+        <ul id="taskList">
+        </ul>
+
+        <div class="install-prompt" id="installContainer" style="display:none;">
+            <p>¿Te gusta la app?</p>
+            <button id="installBtn">Instalar Aplicación</button>
+        </div>
+    </div>
+
+    <div class="bottom-nav">
+        <a href="info.html">Ir a Información</a>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+
+</html>
